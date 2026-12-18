@@ -1,0 +1,8 @@
+,Botnet,BruteForce,DDoS,DoS,Normal,PortScan,WebAttack
+Botnet,412,0,0,0,19,0,0
+BruteForce,0,2726,0,1,18,0,0
+DDoS,0,0,38381,5,18,0,0
+DoS,0,0,0,57924,185,13,0
+Normal,584,21,47,357,557702,39,9
+PortScan,0,0,0,7,8,569,3
+WebAttack,0,1,0,1,27,3,611
